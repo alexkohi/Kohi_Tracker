@@ -146,32 +146,6 @@ A estrutura foi pensada para permitir a evolução do sistema sem exigir a refor
 
 ---
 
-## 📁 Estrutura do Repositório
-
-```text
-KohiTracker/
-│
-├── README.md
-│
-├── docs/
-│   ├── sprint-1/
-│   │   └── requisitos.md
-│   │
-│   ├── sprint-2/
-│   │   ├── README.md
-│   │   ├── diagrama-de-classes.md
-│   │   └── justificativas.md
-│   │
-│   └── sprint-3/
-│
-└── src/
-    └── (implementação futura)
-```
-
-A estrutura será atualizada conforme novas etapas e componentes forem desenvolvidos.
-
----
-
 ## 🚧 Status do Projeto
 
 <kbd>Em desenvolvimento</kbd>
