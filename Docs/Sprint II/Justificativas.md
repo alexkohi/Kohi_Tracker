@@ -1,7 +1,6 @@
-# Sprint II — Justificativas das Decisões de Modelagem
+#Justificativas das Decisões de Modelagem
 
 **Projeto:** KohiTracker
-**Etapa:** Engenharia de Software — Sprint II
 
 ---
 
