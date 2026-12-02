@@ -1,4 +1,4 @@
-# SPEC-003: Arquitetura do Sistema e Comunicação — KohiTracker
+# SPEC-004: Arquitetura do Sistema e Comunicação — KohiTracker
 ---
 
 ## 1. Arquitetura Escolhida
