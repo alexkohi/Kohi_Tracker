@@ -114,14 +114,22 @@ Essas funcionalidades fazem parte da visão de longo prazo e não representam ne
 
 ## 🛠️ Tecnologias
 
-As tecnologias e ferramentas serão definidas e incorporadas progressivamente durante o desenvolvimento.
+O **KohiTracker** foi desenvolvido com foco em tipagem forte de ponta a ponta, arquitetura em camadas orientada a domínio e facilidade de evolução.
+
+### Stack de Desenvolvimento (MVP)
+- **Next.js 14 (App Router) & React:** construção da interface web e dos endpoints REST (Route Handlers).
+- **TypeScript:** tipagem estática aplicada tanto no frontend quanto no backend e na camada de domínio.
+- **Tailwind CSS & Lucide Icons:** estilização responsiva e iconografia da interface.
+- **Prisma ORM:** modelagem de dados e acesso ao banco isolado na camada de repositórios.
+- **SQLite (Desenvolvimento) / PostgreSQL (Evolução):** banco de dados relacional configurado localmente via SQLite, pronto para migração para PostgreSQL (Supabase/Neon) em produção.
+- **bcryptjs & Cookies HTTP-only:** criptografia de senhas com hash seguro e controle de sessão autenticada.
+- **Vitest:** execução de testes unitários automatizados para validação das regras de negócio.
 
 ### Ferramentas e práticas utilizadas
 
 * **Git:** controle de versão.
 * **GitHub:** hospedagem do repositório e gerenciamento do projeto.
 * **UML:** modelagem estrutural e comportamental.
-* **Engenharia de Software:** aplicação de requisitos, modelagem, documentação e desenvolvimento incremental.
 
 > A stack definitiva de desenvolvimento será documentada conforme as decisões de arquitetura e implementação forem estabelecidas.
 
@@ -149,8 +157,6 @@ A estrutura foi pensada para permitir a evolução do sistema sem exigir a refor
 ## 🚧 Status do Projeto
 
 <kbd>Em desenvolvimento</kbd>
-
-O KohiTracker encontra-se em fase de planejamento e modelagem, utilizando as atividades acadêmicas de Engenharia de Software como parte do processo de construção de sua estrutura.
 
 O desenvolvimento será realizado de maneira incremental, com documentação das decisões e evolução progressiva das funcionalidades.
 
