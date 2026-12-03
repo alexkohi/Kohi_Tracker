@@ -3,7 +3,7 @@
 
 ## 1. Arquitetura Escolhida
 
-O KohiTracker adota uma **Arquitetura em Camadas (Layered Architecture)** no modelo **Cliente-Servidor**, estruturada sobre o fluxo unidirecional **`Controller -> Service -> Repository`**, alinhada aos princípios de DDD definidos na `SPEC-002`.
+O KohiTracker adota uma **Arquitetura em Camadas (Layered Architecture)** no modelo **Cliente-Servidor**, estruturada sobre o fluxo unidirecional **`Controller -> Service -> Repository`**, alinhada aos princípios de DDD definidos na `SPEC-003`.
 
 ```text
 src/
