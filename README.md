@@ -156,19 +156,13 @@ O desenvolvimento será realizado de maneira incremental, com documentação das
 
 ---
 
-## 🎓 Contexto Acadêmico
-
-O KohiTracker também é desenvolvido como projeto prático no contexto da disciplina de Engenharia de Software.
-
-O projeto busca aplicar, de maneira prática, os conhecimentos adquiridos durante a graduação, desde o levantamento de requisitos e modelagem até as futuras etapas de implementação, testes e manutenção.
-
 ---
 
 ## 📌 Links
 
 | Recurso             | Link                                                                |
 | ------------------- | ------------------------------------------------------------------- |
-| Repositório         | [KohiTracker no GitHub](https://github.com/alexkohi/KohiTracker) |
+| Repositório         | [KohiTracker no GitHub](https://github.com/alexkohi/Kohi_Tracker) |
 | Documentação        | [Pasta docs](docs/)                                                 |
 
 
