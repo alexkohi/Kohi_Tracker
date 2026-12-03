@@ -163,7 +163,7 @@ O desenvolvimento será realizado de maneira incremental, com documentação das
 | Recurso             | Link                                                                |
 | ------------------- | ------------------------------------------------------------------- |
 | Repositório         | [KohiTracker no GitHub](https://github.com/alexkohi/Kohi_Tracker) |
-| Documentação        | [Pasta docs](docs/)                                                 |
+| Documentação        | [Pasta docs](Docs/)                                                 |
 
 
 
