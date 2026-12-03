@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // Para evoluir para PostgreSQL (Supabase/Neon), altere para "postgresql"
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id           String             @id @default(uuid())
+  email        String             @unique
+  senhaHash    String
+  apelido      String
+  biografia    String             @default("")
+  avatarUrl    String             @default("https://api.dicebear.com/9.x/thumbs/svg?seed=KohiUser")
+  bannerUrl    String             @default("https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1400&q=80")
+  dataCadastro DateTime           @default(now())
+  registros    RegistroCatalogo[]
+}
+
+model Midia {
+  id             String             @id @default(uuid())
+  titulo         String
+  tipo           String             // JOGO | FILME | SERIE | ANIME | MANGA | LIVRO
+  sinopse        String
+  capaUrl        String
+  anoLancamento  Int
+  unidade        String             // horas | minutos | episodios | capitulos | paginas
+  totalProgresso Int
+  criador        String             // Diretor, Autor, Estúdio ou Desenvolvedora
+  registros      RegistroCatalogo[]
+}
+
+model RegistroCatalogo {
+  id             String     @id @default(uuid())
+  usuarioId      String
+  midiaId        String
+  status         String     @default("PLANEJO") // PLANEJO | FAZENDO | CONCLUIDO | ABANDONADO
+  progressoAtual Int        @default(0)
+  favorito       Boolean    @default(false)
+  dataAtualizado DateTime   @updatedAt
+  usuario        Usuario    @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  midia          Midia      @relation(fields: [midiaId], references: [id], onDelete: Cascade)
+  avaliacao      Avaliacao?
+
+  // RN01: Um usuário não pode ter dois registros para a mesma mídia
+  @@unique([usuarioId, midiaId])
+}
+
+model Avaliacao {
+  id             String           @id @default(uuid())
+  registroId     String           @unique
+  nota           Int              // 1 a 10
+  comentario     String           @default("")
+  dataPublicacao DateTime         @default(now())
+  registro       RegistroCatalogo @relation(fields: [registroId], references: [id], onDelete: Cascade)
+}
